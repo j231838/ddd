@@ -1,0 +1,8 @@
+-- Instant Crash Script
+while true do
+    task.spawn(function()
+        while true do
+            game:GetService("RunService").RenderStepped:Fire()
+        end
+    end)
+end
